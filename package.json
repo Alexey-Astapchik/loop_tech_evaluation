@@ -1,0 +1,24 @@
+{
+  "name": "loop-tech-evaluation",
+  "version": "1.0.0",
+  "description": "Enterprise-grade data-driven Playwright test suite for Loop technical evaluation",
+  "author": "Alexey Astapchik",
+  "license": "ISC",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:report": "open playwright-report/index.html || playwright show-report",
+    "test:web-app": "playwright test --grep 'Web Application'",
+    "test:mobile-app": "playwright test --grep 'Mobile Application'"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

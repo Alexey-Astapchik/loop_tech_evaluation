@@ -1,0 +1,54 @@
+{
+  "version": "1.0.0",
+  "description": "Technical evaluations",
+  "testCases": [
+    {
+      "id": "TC001",
+      "description": "Verify 'Implement user authentication' task is in To Do column with correct tags",
+      "project": "Web Application",
+      "taskName": "Implement user authentication",
+      "expectedColumn": "To Do",
+      "expectedTags": ["Feature", "High Priority"]
+    },
+    {
+      "id": "TC002",
+      "description": "Verify 'Fix navigation bug' task is in To Do column with Bug tag",
+      "project": "Web Application",
+      "taskName": "Fix navigation bug",
+      "expectedColumn": "To Do",
+      "expectedTags": ["Bug"]
+    },
+    {
+      "id": "TC003",
+      "description": "Verify 'Design system updates' task is in In Progress column with Design tag",
+      "project": "Web Application",
+      "taskName": "Design system updates",
+      "expectedColumn": "In Progress",
+      "expectedTags": ["Design"]
+    },
+    {
+      "id": "TC004",
+      "description": "Verify 'Push notification system' task is in To Do column with Feature tag",
+      "project": "Mobile Application",
+      "taskName": "Push notification system",
+      "expectedColumn": "To Do",
+      "expectedTags": ["Feature"]
+    },
+    {
+      "id": "TC005",
+      "description": "Verify 'Offline mode' task is in In Progress column with correct tags",
+      "project": "Mobile Application",
+      "taskName": "Offline mode",
+      "expectedColumn": "In Progress",
+      "expectedTags": ["Feature", "High Priority"]
+    },
+    {
+      "id": "TC006",
+      "description": "Verify 'App icon design' task is in Done column with Design tag",
+      "project": "Mobile Application",
+      "taskName": "App icon design",
+      "expectedColumn": "Done",
+      "expectedTags": ["Design"]
+    }
+  ]
+}
